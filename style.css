@@ -25,3 +25,15 @@ blockquote p { margin: 0; }
 :focus-visible { outline: 3px solid #a34a00; outline-offset: 3px; }
 /* Anpassning för mindre skärmar */
 @media (max-width: 38rem) { .testimonial { grid-template-columns: 1fr; } .testimonial img { max-width: min(100%, 16rem); } }
+
+/* Anpassning för mobil */
+@media (max-width: 38rem) {
+    main {
+        padding: 1rem;
+    }
+
+    h1, h2, h3 {
+        overflow-wrap: break-word;
+    }
+}
+h1, h2, h3 { hyphens: auto; }
