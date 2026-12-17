@@ -1,7 +1,19 @@
-# Laboration 2 – Tillgänglig design och typografi
+﻿# Laboration 2 – Tillgänglig design och typografi
 
 En responsiv webbplats med HTML och extern CSS. Originaltext och tre bilder kommer från kursmaterialet. Google Fonts används för Open Sans.
 
-Öppna index.html i webbläsaren. Publicera filerna med GitHub Pages.
+## Ändringar efter feedback
 
-Kontrollera HTML, kontrast, tangentbordsnavigering och mobilvy före inlämning.
+- Kortat ner ingressen och delat upp texten i flera stycken.
+- Lagt till tydliga underrubriker.
+- Flyttat information om tekniker och verktyg och tagit bort upprepningar.
+- Tagit bort article-elementet.
+- Anpassat radlängden för bättre läsbarhet.
+
+## Testning
+
+Kontrollera HTML, CSS, kontrast, radlängd, tangentbordsnavigering och mobilvy före inlämning.
+
+## Publicerad webbplats
+
+https://njahsy05-ops.github.io/laboration-2/
